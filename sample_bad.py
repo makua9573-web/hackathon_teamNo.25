@@ -1,3 +1,6 @@
+import math
+
+
 def calc_total():
     item1 = input("商品1の値段を入力してください")
     item2 = input("商品2の値段を入力してください")
